@@ -1,0 +1,959 @@
+{
+ "graphics": [
+  {
+   "name": "arrow-straight-right-white",
+   "props": {
+    "kind": "arrow-straight-right",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-straight-right-yellow",
+   "props": {
+    "kind": "arrow-straight-right",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-straight-down-white",
+   "props": {
+    "kind": "arrow-straight-down",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-straight-down-yellow",
+   "props": {
+    "kind": "arrow-straight-down",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-curved-right-white",
+   "props": {
+    "kind": "arrow-curved-right",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-curved-right-yellow",
+   "props": {
+    "kind": "arrow-curved-right",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-curved-down-white",
+   "props": {
+    "kind": "arrow-curved-down",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-curved-down-yellow",
+   "props": {
+    "kind": "arrow-curved-down",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-hand-drawn-white",
+   "props": {
+    "kind": "arrow-hand-drawn",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-hand-drawn-yellow",
+   "props": {
+    "kind": "arrow-hand-drawn",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-loop-white",
+   "props": {
+    "kind": "arrow-loop",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-loop-yellow",
+   "props": {
+    "kind": "arrow-loop",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "arrow-curved-right-red",
+   "props": {
+    "kind": "arrow-curved-right",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "circle-highlight-white",
+   "props": {
+    "kind": "circle-highlight",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "circle-highlight-yellow",
+   "props": {
+    "kind": "circle-highlight",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "circle-highlight-red",
+   "props": {
+    "kind": "circle-highlight",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-scribble-white",
+   "props": {
+    "kind": "underline-scribble",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-scribble-yellow",
+   "props": {
+    "kind": "underline-scribble",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-scribble-red",
+   "props": {
+    "kind": "underline-scribble",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "ellipse-wide-white",
+   "props": {
+    "kind": "ellipse-wide",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "ellipse-wide-yellow",
+   "props": {
+    "kind": "ellipse-wide",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-straight-white",
+   "props": {
+    "kind": "underline-straight",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-straight-yellow",
+   "props": {
+    "kind": "underline-straight",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-double-white",
+   "props": {
+    "kind": "underline-double",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "underline-double-yellow",
+   "props": {
+    "kind": "underline-double",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "scribble-zigzag-white",
+   "props": {
+    "kind": "scribble-zigzag",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "scribble-zigzag-yellow",
+   "props": {
+    "kind": "scribble-zigzag",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "bracket-pair-white",
+   "props": {
+    "kind": "bracket-pair",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "bracket-pair-yellow",
+   "props": {
+    "kind": "bracket-pair",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "cross-out-red",
+   "props": {
+    "kind": "cross-out",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 26,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "callout-box-dark-blank",
+   "props": {
+    "kind": "callout-box-dark",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "callout-box-light-blank",
+   "props": {
+    "kind": "callout-box-light",
+    "color": "#101014",
+    "accent": "#FF3B30",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "speech-bubble-left-blank",
+   "props": {
+    "kind": "speech-bubble-left",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "speech-bubble-right-blank",
+   "props": {
+    "kind": "speech-bubble-right",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "thought-bubble-blank",
+   "props": {
+    "kind": "thought-bubble",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "label-pointer-blank",
+   "props": {
+    "kind": "label-pointer",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "badge-burst-blank-red",
+   "props": {
+    "kind": "badge-burst",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "badge-burst-blank-yellow",
+   "props": {
+    "kind": "badge-burst",
+    "color": "#101014",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "badge-circle-blank-yellow",
+   "props": {
+    "kind": "badge-circle",
+    "color": "#101014",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "badge-circle-blank-red",
+   "props": {
+    "kind": "badge-circle",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "badge-ribbon-blank-red",
+   "props": {
+    "kind": "badge-ribbon",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "badge-pill-blank-white",
+   "props": {
+    "kind": "badge-pill",
+    "color": "#101014",
+    "accent": "#FFFFFF",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "sticker-new-burst-red",
+   "props": {
+    "kind": "badge-burst",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "NEW",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "sticker-sale-circle-yellow",
+   "props": {
+    "kind": "badge-circle",
+    "color": "#101014",
+    "accent": "#FFD400",
+    "text": "SALE",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "sticker-free-pill-green",
+   "props": {
+    "kind": "badge-pill",
+    "color": "#FFFFFF",
+    "accent": "#34C759",
+    "text": "FREE",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "sticker-live-pill-red",
+   "props": {
+    "kind": "badge-pill",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "LIVE",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "sticker-amharic-new-addis-burst-red",
+   "props": {
+    "kind": "badge-burst",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "አዲስ",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "sticker-amharic-discount-qinash-ribbon-yellow",
+   "props": {
+    "kind": "badge-ribbon",
+    "color": "#101014",
+    "accent": "#FFD400",
+    "text": "ቅናሽ",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "frame-polaroid",
+   "props": {
+    "kind": "frame-polaroid",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "frame-phone",
+   "props": {
+    "kind": "frame-phone",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "frame-rounded-border-white",
+   "props": {
+    "kind": "frame-rounded-border",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "frame-viewfinder-corners-white",
+   "props": {
+    "kind": "frame-corners",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "progress-bar-25",
+   "props": {
+    "kind": "progress-bar",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.25
+   }
+  },
+  {
+   "name": "progress-bar-50",
+   "props": {
+    "kind": "progress-bar",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "progress-bar-75",
+   "props": {
+    "kind": "progress-bar",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.75
+   }
+  },
+  {
+   "name": "progress-bar-100",
+   "props": {
+    "kind": "progress-bar",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 1.0
+   }
+  },
+  {
+   "name": "rating-stars-5",
+   "props": {
+    "kind": "rating-stars",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 5
+   }
+  },
+  {
+   "name": "rating-stars-4",
+   "props": {
+    "kind": "rating-stars",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 4
+   }
+  },
+  {
+   "name": "icon-heart-white",
+   "props": {
+    "kind": "icon-heart",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-heart-red",
+   "props": {
+    "kind": "icon-heart",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-bell-white",
+   "props": {
+    "kind": "icon-bell",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-bell-yellow",
+   "props": {
+    "kind": "icon-bell",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-play-white",
+   "props": {
+    "kind": "icon-play",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-share-white",
+   "props": {
+    "kind": "icon-share",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-location-pin-white",
+   "props": {
+    "kind": "icon-location-pin",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-location-pin-red",
+   "props": {
+    "kind": "icon-location-pin",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-check-white",
+   "props": {
+    "kind": "icon-check",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-check-green",
+   "props": {
+    "kind": "icon-check",
+    "color": "#34C759",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-cross-white",
+   "props": {
+    "kind": "icon-cross",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-cross-red",
+   "props": {
+    "kind": "icon-cross",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-star-white",
+   "props": {
+    "kind": "icon-star",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-star-yellow",
+   "props": {
+    "kind": "icon-star",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  },
+  {
+   "name": "icon-comment-white",
+   "props": {
+    "kind": "icon-comment",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "strokeWidth": 22,
+    "value": 0.5
+   }
+  }
+ ],
+ "motion": [
+  {
+   "name": "arrow-draw-on-white",
+   "props": {
+    "kind": "arrow-draw-on",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "seconds": 2.5
+   }
+  },
+  {
+   "name": "arrow-draw-on-yellow",
+   "props": {
+    "kind": "arrow-draw-on",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "seconds": 2.5
+   }
+  },
+  {
+   "name": "circle-draw-on-red",
+   "props": {
+    "kind": "circle-draw-on",
+    "color": "#FF3B30",
+    "accent": "#FFD400",
+    "text": "",
+    "seconds": 2.5
+   }
+  },
+  {
+   "name": "underline-draw-on-yellow",
+   "props": {
+    "kind": "underline-draw-on",
+    "color": "#FFD400",
+    "accent": "#FFD400",
+    "text": "",
+    "seconds": 2
+   }
+  },
+  {
+   "name": "tap-indicator",
+   "props": {
+    "kind": "tap-indicator",
+    "color": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "text": "",
+    "seconds": 2.2
+   }
+  },
+  {
+   "name": "swipe-up",
+   "props": {
+    "kind": "swipe-up",
+    "color": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "text": "",
+    "seconds": 3
+   }
+  },
+  {
+   "name": "heart-like-burst",
+   "props": {
+    "kind": "heart-burst",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "seconds": 2.5
+   }
+  },
+  {
+   "name": "follow-button-press",
+   "props": {
+    "kind": "follow-button-press",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "Follow",
+    "seconds": 3
+   }
+  },
+  {
+   "name": "checkmark-pop-green",
+   "props": {
+    "kind": "checkmark-pop",
+    "color": "#FFFFFF",
+    "accent": "#34C759",
+    "text": "",
+    "seconds": 2
+   }
+  },
+  {
+   "name": "confetti-burst",
+   "props": {
+    "kind": "confetti-burst",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "seconds": 3
+   }
+  },
+  {
+   "name": "countdown-3-2-1",
+   "props": {
+    "kind": "countdown-3-2-1",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "seconds": 3
+   }
+  },
+  {
+   "name": "progress-bar-fill",
+   "props": {
+    "kind": "progress-bar-fill",
+    "color": "#FFFFFF",
+    "accent": "#FFD400",
+    "text": "",
+    "seconds": 3
+   }
+  },
+  {
+   "name": "rec-indicator",
+   "props": {
+    "kind": "rec-indicator",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "seconds": 4
+   }
+  },
+  {
+   "name": "location-pin-drop",
+   "props": {
+    "kind": "location-pin-drop",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "",
+    "seconds": 2.5
+   }
+  },
+  {
+   "name": "notification-pop",
+   "props": {
+    "kind": "notification-pop",
+    "color": "#FFFFFF",
+    "accent": "#FF3B30",
+    "text": "New message",
+    "seconds": 3
+   }
+  }
+ ]
+}

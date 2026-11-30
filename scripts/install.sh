@@ -99,7 +99,10 @@ if [ -d "$HERE/kit/extras" ]; then
   for s in "$HERE"/kit/extras/skills/*/; do
     [ -d "$s" ] || continue
     name="$(basename "$s")"
-    if [ -e "$HOME/.claude/skills/$name" ]; then ok "$name (already there)"; else miss "$name (from the extras)"; run cp -R "$s" "$HOME/.claude/skills/$name"; fi
+    if [ -e "$HOME/.claude/skills/$name" ]; then
+      ok "$name (existing instructions preserved; add missing private resources)"
+      run cp -Rn "$s/." "$HOME/.claude/skills/$name/"
+    else miss "$name (from the extras)"; run cp -R "$s" "$HOME/.claude/skills/$name"; fi
   done
   for pair in "cutroom-references:cutroom/references" "beat-grid-references:beat-grid/references"; do
     src="$HERE/kit/extras/${pair%%:*}"; dst="$HOME/.claude/skills/${pair##*:}"

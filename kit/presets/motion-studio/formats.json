@@ -1,0 +1,6 @@
+{
+  "9x16": {"width": 1080, "height": 1920, "use": "TikTok, Reels, Shorts"},
+  "1x1": {"width": 1080, "height": 1080, "use": "Feed posts, campaigns"},
+  "4x5": {"width": 1080, "height": 1350, "use": "Instagram feed (tallest allowed)"},
+  "16x9": {"width": 1920, "height": 1080, "use": "YouTube, presentations"}
+}

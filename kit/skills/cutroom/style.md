@@ -8,6 +8,16 @@ Read at the start of every video. Add a dated line when he confirms or rejects s
 - Use the pictures and clips he supplies as they are.
 
 ## Look
+- 2026-11-27 correction after Frumentius: no framed photo rectangles or tabletop/storyboard tableaux. Use extracted subject cutouts in immersive scene space, camera travel through depth, a rapid story-driven hook with match cuts and 3D motion. Remove running headers, page counters and small footer captions. Credit only at the ending. Use the actual supplied premium sound/music reference for the hook and effects.
+- 2026-11-27: Vox-style work uses composed paper collages, cutout people/objects, maps and short annotations. Do not fill the entire screen with one supplied image. This overrides older full-bleed picture guidance for Vox films.
+- 2026-11-25: one consistent colour for his personal brand: emerald green ("more premium and luxurious"). Used so far:
+  accent #0b7a57 on light paper #f2f1ec, deep #062219 for dark cards, mint #3fd6a2 for the key word on dark, cream #f3efe4
+  text. Client brands keep their own colours (Doxa's logo stays purple on the emerald card).
+- 2026-11-25: for explainers he wants more motion and a small moving picture for each idea (a browser window, a search
+  result rising, a chat answer, bars, stars), not only words; and a clear ending that leads to Doxa when the topic is
+  what Doxa sells (logo, "We build it with you.", doxaplc.com), with "Edit by Cheri" small under it.
+- Liked references (2026-11-25): a diagram the camera travels around with one spoken word on screen at a time and a
+  "screenshot this" overview; fast word-by-word type to a voice; Luca Radez's intro reel.
 - 2026-11-25, Work Showcase notes: he prefers a beautiful photograph as the background (soft nature pictures he picks from
   Pinterest) to flat paper-white or hard colour fields (yellow, green, blue slides). Ask for or reuse his background
   pictures; text in deep ink with the key word in cream.
@@ -23,12 +33,15 @@ Read at the start of every video. Add a dated line when he confirms or rejects s
 - His own picture only as a tiny round avatar, never large. More real-world pictures in general.
 
 ## Pace and voice
+- 2026-11-27 correction: around two minutes is welcome for documentary storytelling. Do not compress it to one minute or rush narration; preserve the build-up and natural phrase pauses.
+- 2026-11-27: For Frumentius, user now wants shorter fast-paced BOTH versions, male Amharic narration, and visible word-by-word subtitles in BOTH languages. This overrides the previous no-Amharic-subtitles rule. Time visuals to spoken content words; show each named character/place/action rather than reuse unrelated scenery. Strong contrast, protected caption band and foreground layering.
 - Fast pacing: no added pauses between scenes; trim the voice's own long silences to about a quarter second. Hold only
   where the viewer must read or screenshot.
 - Narration, when used, is lively and a little fast (about +15 to +20 %).
 - Amharic versions: short on-screen words only, no subtitles, no narration; he records his own voice over it.
 
 ## Sound
+- 2026-11-25: he hates the generated music bed (plucked strings, grid percussion) reused under narrated videos: "use sth else or just drop it". Voice and effects only by default; if music, a different real track each time, never the same bed twice.
 - 2026-11-25: in a row of like scenes (the four sites) picture and sound must "rock together" exactly: put the gestures on
   the straight hits (kick on one, claps on two and four), not on syncopated ones, start each move at full strength on its
   frame, and use sounds with an instant attack (`camera-shutter`, `click-soft`, `stamp-thunk`); `shutter-soft` and
@@ -45,9 +58,11 @@ Read at the start of every video. Add a dated line when he confirms or rejects s
   same one twice in a row. Whooshes are rare and never on text.
 
 ## Captions
+- 2026-11-27: no broad black backing gradient or shadow band behind captions. Keep word text readable using a crisp outline; no blurred bottom-screen shadow. Hooks may use brief geometric grids, split screens and rapid match-cut bursts to the reference audio.
 - Vary them from line to line (size, emphasis, entrance); never the same pill on every line.
 
 ## Working together
+- 2026-11-27: Do not prepare CapCut clips, separate scenes, or handoff kits unless explicitly requested. Deliver the finished video by default. This overrides older automatic CapCut handoff rules.
 - Use both graphics engines in one video, each for what it does best (2026-11-22).
 - Paid tools only after the cost is stated and he says yes.
 
@@ -77,3 +92,5 @@ Read at the start of every video. Add a dated line when he confirms or rejects s
   words painted on the road), not words spinning in the air. Mix styles in one video: in-scene text, a rotating 3D carousel
   of clip cards, Vox paper moments (taped photos, red stamp, highlighter). Cuts: do not cut back to nearly the same moment
   of the same clip; return to a clip seconds later or go to a different scene, so each cut shows something new.
+
+- 2026-11-30: COP32 hospitality/Doxa business-readiness films use English narration and captions. Doxa promotional work uses its official purple palette and targets business-owner enquiries. Personal emerald defaults do not override Doxa branding.

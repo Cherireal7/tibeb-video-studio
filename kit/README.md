@@ -17,3 +17,7 @@ overwrites a `style.md` that is already there.
 
 Guides and skills by other people that came without an open licence are not in this repository: see `extras.README.md` for what they are and how a
 teammate gets them.
+
+## Current backups
+
+See [ASSET-BACKUP.md](ASSET-BACKUP.md) and `studio-assets.json` for the private media/skill backup, including Telegram inspiration, SFX, music and downloaded packs. Reusable template presets are included in `presets/motion-studio/`; [the animation catalogue](guides/10-animation-catalog.md) lists all installed skills.

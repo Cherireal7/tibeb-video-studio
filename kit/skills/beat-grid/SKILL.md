@@ -6,11 +6,11 @@ description: Make a music-led motion video where the music comes first and every
 # Beat grid
 
 The music is written first, as a plan. The picture is then placed on the music's grid, never the other way round.
-Learned from Luca Radez's guide "The Motion Setup" (motion.lucaradez.com; get it from its author), built into the
+Learned from Luca Radez's guide "The Motion Setup" (private copy: `references/The-Motion-Setup.pdf`), built into the
 studio as `studio grid`.
 
-Read `~/.claude/skills/cutroom/style.md` first: the studio's taste still applies (one 9:16 video, the credit line at the
-end, the house look). This route is the exception to "no music by default": here the music is the point.
+Read `~/.claude/skills/cutroom/style.md` first: the user's taste still applies (one 9:16 video, "Edit by Cheri" at the
+end, paper look, no dark neon). This route is the exception to "no music by default": here the music is the point.
 
 ## The grid
 

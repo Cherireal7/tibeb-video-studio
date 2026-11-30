@@ -9,8 +9,7 @@ One word starts a video. `cutroom` alone asks what is being made; `cutroom <idea
 
 ## When it starts
 
-1. Read `style.md` next to this file (the studio's standing taste; it overrides defaults in every other skill). If there is
-   none yet, copy `style.example.md` to `style.md` and fill it in as notes come.
+1. Read `style.md` next to this file (the user's standing taste; it overrides defaults in every other skill).
 2. Read `~/Documents/resolve-assist/CLAUDE.md` (the workspace guide: folders, tools, editor) and `~/.config/studio/config`.
 3. If a project is named, read `~/Documents/resolve-assist/projects/<name>/brief.md` and `project.json` first.
    New material: `studio new "<Name>"`, files go in its `inbox/`, then `studio add "<Name>"` (or the `project_intake` tool).
@@ -21,7 +20,7 @@ One word starts a video. `cutroom` alone asks what is being made; `cutroom <idea
 
 | The request | Route | Read |
 |---|---|---|
-| Raw phone footage of someone talking | Phone footage edit (below) | this file |
+| Raw phone footage of him talking | Phone footage edit (below) | this file, `references/source-*.md` |
 | A premium minimal talking-head edit | `minimal-talking-head` skill | that skill |
 | A bold editorial talking-head reel (big Anton words, B-roll, split screens), rendered by Python and ffmpeg | `talking-head-reels` skill; run its scripts with `~/.local/share/studio/venv/bin/python` | that skill |
 | A voice-over turned into a glass-frame documentary reel | `voiceover-glass-reel` skill: needs After Effects (not installed) and Higgsfield credits for every picture, so ask first | that skill |
@@ -30,6 +29,7 @@ One word starts a video. `cutroom` alone asks what is being made; `cutroom <idea
 | A music-led intro, a drop, slides or words landing on the beat | `beat-grid` skill (`studio grid`): music first, every cue on a frame that is a hit | that skill |
 | A product, app or brand animation with UI in 3D space | `motion-design` skill | that skill |
 | A real 3D scene (desk, room, product) | `3d-animator` skill | that skill |
+| A premium "$1M" software/SaaS/AI launch film, or a reel with a big word behind the head and 3D orbiting the speaker; a sound pass with supplied effects | `premium-motion` skill (Zane Hoyer pack); its motion craft also applies to any route, its neon look only to client work | that skill |
 | AI-generated images or clips | Higgsfield skills, only after stating the credit cost and getting an OK | workspace guide |
 
 Most videos mix routes: plan scene by scene, give each scene to the engine that does it best, and keep one look
@@ -98,8 +98,9 @@ cuts), FORMAT, LOOK (exact hex colours, named fonts, what is banned), MOTION (th
 SOUND (one sound per action, on its frame), QUALITY CHECK, RULES. The quality check is the part that matters most: render,
 look at a frame from every half second, critique it as a senior motion designer would (story, layout, spacing, type, timing,
 readability, sound against picture), fix, and repeat for several rounds, noting what was weak and what changed each round.
-Use real assets (the product's own screenshots, icon and colours). Style starting points worth naming in a brief: particles, liquid morph, glassmorphism, kinetic type, isometric, clay,
-ASCII, split-flap, VHS, halftone, Bauhaus, pixel art, blueprint, art deco, neo-brutalism. More in `references/prompt-libraries.md`. `reanimate` copies the motion of a reference.
+Use real assets (the product's own screenshots, icon and colours). Twenty style starting points (particles, liquid morph,
+glassmorphism, kinetic type, isometric, clay, ASCII, split-flap, VHS, halftone, Bauhaus, pixel art, blueprint, art deco,
+neo-brutalism and more) are in `references/source-motion-graphics-prompts.md`. `reanimate` copies the motion of a reference.
 
 ## Rules for every route
 
@@ -107,7 +108,7 @@ ASCII, split-flap, VHS, halftone, Bauhaus, pixel art, blueprint, art deco, neo-b
   the storyboard, so each row of the storyboard already has its step on the grid and its sound.
 - Storyboard before rendering; stills before a preview; a preview before the final. Say how long a long render takes
   before starting it.
-- One vertical 9:16 video per request, ending with the studio's credit line (`credit=` in `~/.config/studio/config`; none when it is empty).
+- One vertical 9:16 video per request, ending with the credit "Edit by Cheri".
 - Shots should turn into each other where they can; no cross dissolves. Something is always moving. Fast first,
   then slower for longer.
 - Everything runs locally and free. Paid services (Higgsfield credits, ElevenLabs, Suno, Beeble, HeyGen cloud or Pro,
@@ -115,9 +116,13 @@ ASCII, split-flap, VHS, halftone, Bauhaus, pixel art, blueprint, art deco, neo-b
 - Real pictures before mock-ups: search Wikimedia Commons with the built-in tool, then the archives in
   `references/picture-sources.md`, and record each picture's source and licence in the project.
 - Other people's reels as references or grid tiles: `yt-dlp <link>` into the project's `refs/`.
+- Reference and inspiration videos are mined for sound as well as picture: copy them into
+  `library/user-sfx/inspo-videos/`, run `~/.local/share/studio/venv/bin/python <this skill>/scripts/sfx_harvest.py <videos>
+  --out ../harvested --tag inspo` (demucs drops the voice; each hit is cut, classed and saved with a still and `index.md`),
+  then rebuild the library index. Use these harvested sounds first.
 - Every delivered video also goes out as layers he can edit in CapCut: each shot its own clip, each effect its own clip on its
   own track (transparent ProRes 4444 `.mov` over footage, MP4 for full-frame scenes), captions as CapCut text, music separate,
-  then `resolve_assist.capcut.build_draft`. Reference: `studio layers "<Project>"`, which reads `build/layers.json`
+  then `resolve_assist.capcut.build_draft`. Reference: `~/Documents/resolve-assist/projects/Before You Win/build/handoff6.py`
   (renders each HyperFrames group alone by hiding the others and scrubbing the same timeline over its time range). Also write
   `edit.json` so the Tibeb app opens it (WebM copies of the transparent layers). Say what stays retypeable and what is baked.
 - Commit and push the studio repos after each large stage. Report honestly what was checked and what was not.
@@ -133,6 +138,8 @@ ASCII, split-flap, VHS, halftone, Bauhaus, pixel art, blueprint, art deco, neo-b
 | Python for cutouts, shake tools, mixers (numpy, pillow, scipy, opencv, rembg) | `~/.local/share/studio/venv/bin/python` |
 | Cutout model | `~/.local/share/studio/models` |
 | Launcher | `studio help` |
-| The guides this was learned from (links, not copies) | the app's Guides screen, "Where this comes from" |
+| The three workflows this was learned from | `references/source-*.md` |
 | Free archives for real pictures (Commons, Library of Congress, the Met, NASA and more) | `references/picture-sources.md` |
 | Prompt libraries to browse for looks and moves | `references/prompt-libraries.md` |
+
+Project language and branding: preserve the requested narration language. COP32 hospitality/Doxa business-readiness videos use English. Doxa promotional work uses its official purple palette; the personal emerald palette does not override Doxa branding.

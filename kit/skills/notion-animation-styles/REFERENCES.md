@@ -1,0 +1,1 @@
+The original recipes by Shaan Johari (@viashaan) are kept in Tibeb’s private asset backup. Restore `skills/notion-animation-styles/references/` from the private repository beside SKILL.md before using this skill. Source: https://ruby-cotija-fb5.notion.site/Animation-styles-you-can-build-with-Claude-or-Codex-3fa28691eca3814ebb34c73a7cc261bf
