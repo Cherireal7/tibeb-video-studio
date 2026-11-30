@@ -13,6 +13,6 @@ original licence as `LICENSE.upstream`. Tested here on 2026-11-26.
 | `particle-system` | github.com/iart-ai/webgl-animation-skills | (c) 2026 iart.ai |
 | `animation-principles`, `shot-composition` | github.com/iart-ai/motion-design-skills | (c) 2026 iart.ai |
 
-The studio's own skills are `cutroom`, `beat-grid` and `minimal-talking-head`.
+The studio’s own skills are `cutroom`, `beat-grid`, `minimal-talking-head` and `business-explainer`. The original business-explainer example is also covered by Tibeb’s MIT licence. `notion-animation-styles` is an original source-discovery workflow; the linked recipe text remains with its author, Shaan Johari (@viashaan).
 Skills that came without an open licence (`3d-animator`, `saas-animation`, `vox-motion-graphics` and others) are not in
 this repository: see `../extras.README.md`.

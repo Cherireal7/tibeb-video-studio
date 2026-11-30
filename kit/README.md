@@ -1,23 +1,15 @@
-# The kit
+# The public Tibeb kit
 
-What ships with Tibeb besides the app itself. Plain files, so they also work in a terminal session.
+Reusable files for making short videos with a coding assistant. Everything in this kit is available in this repository; no private asset backup is needed.
 
-| Folder | What |
+| Folder | Use |
 |---|---|
-| `prompts/` | Starting points for the Make screen (front matter: title, summary, needs) |
-| `guides/` | The pages shown on the Guides screen |
-| `skills/cutroom/` | The start-word skill: routes, the phone-footage workflow, picture sources, a style template |
-| `skills/beat-grid/` | Music first; every cut, word and sound on a frame that is a hit |
-| `skills/minimal-talking-head/` | A clean talking-head edit style |
-| `skills/threejs-*`, `map-animation`, `kinetic-typography`, `chart-animation` and nine more | Sixteen open-source (MIT) skills by other people, unchanged: see `skills/THIRD-PARTY.md` |
+| `prompts/` | Starting briefs shown on the Make screen |
+| `guides/` | Story, pacing, captions, sound and rendering workflows |
+| `skills/` | Installable workflows and attributed open-source animation skills |
+| `presets/motion-studio/` | Format, look, template and overlay definitions |
+| `../examples/business-explainer/` | Runnable, editable 12-second 3D business explainer |
 
-`skills/cutroom/style.md` is the studio's own house style, dated note by note; a teammate starts from it and adds
-their own. `scripts/install.sh` copies the skills into `~/.claude/skills` (and links them for Codex) and never
-overwrites a `style.md` that is already there.
+Start with [Build a business explainer](guides/11-build-a-business-explainer.md), [the public library index](ASSET-LIBRARY.md), or `./scripts/install.sh --skills-only`. Keep or customise the example style rules for your brand. Existing local styles are preserved by the installer.
 
-Guides and skills by other people that came without an open licence are not in this repository: see `extras.README.md` for what they are and how a
-teammate gets them.
-
-## Current backups
-
-See [ASSET-BACKUP.md](ASSET-BACKUP.md) and `studio-assets.json` for the private media/skill backup, including Telegram inspiration, SFX, music and downloaded packs. Reusable template presets are included in `presets/motion-studio/`; [the animation catalogue](guides/10-animation-catalog.md) lists all installed skills.
+See `skills/THIRD-PARTY.md` for upstream licences and `extras.README.md` for optional references you obtain separately. Personal media and downloaded reference packs are not part of the public kit.

@@ -1,0 +1,9 @@
+{
+  "name": "tibeb-business-explainer-example",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {"render": "node render.mjs", "still": "node render.mjs --still=8"},
+  "dependencies": {"three": "0.185.1", "puppeteer-core": "25.12.0"},
+  "engines": {"node": ">=22"}
+}

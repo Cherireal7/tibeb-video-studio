@@ -1,23 +1,33 @@
 {
+  "scope": "public",
   "updated": "2026-11-30",
-  "repository": "Cherireal7/tibeb-studio-assets",
-  "visibility": "private",
-  "release": "snapshot-2026-11-30",
-  "skills": 50,
-  "media_archives": [
-    {
-      "asset": "tibeb-library-2026-11-30.tar.gz",
-      "files": 1255,
-      "bytes": 767913191,
-      "sha256": "07e287e064e81a76d0980eff66adba75a4800a44335b575c3ebb84d7ca742c13"
-    },
-    {
-      "asset": "tibeb-downloaded-assets-2026-11-30.tar.gz",
-      "files": 235,
-      "bytes": 217381155,
-      "sha256": "982995814da4f33906ca4f7d3a820da416bda579b983d98d9f771619e7ba53b0"
-    }
+  "skills": [
+    "animation-principles",
+    "beat-grid",
+    "business-explainer",
+    "chart-animation",
+    "cutroom",
+    "diagram-animation",
+    "explainer-video",
+    "isometric-animation",
+    "kinetic-typography",
+    "map-animation",
+    "minimal-talking-head",
+    "notion-animation-styles",
+    "particle-system",
+    "shot-composition",
+    "threejs-animation",
+    "threejs-fundamentals",
+    "threejs-geometry",
+    "threejs-lighting",
+    "threejs-materials",
+    "threejs-postprocessing",
+    "threejs-shaders"
   ],
-  "restore": "gh release download snapshot-2026-11-30 --repo Cherireal7/tibeb-studio-assets --dir kit/extras/downloads",
-  "notion_style_recipes": 60
+  "presets": "kit/presets/motion-studio",
+  "guide": "kit/guides/11-build-a-business-explainer.md",
+  "example": "examples/business-explainer",
+  "style_sources": "kit/skills/notion-animation-styles/references/index.md",
+  "source_style_cards": 60,
+  "media": "Bring your own or appropriately licensed media; no private archive required."
 }

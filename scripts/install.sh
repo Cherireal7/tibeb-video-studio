@@ -6,6 +6,20 @@
 set -u
 CHECK=0; [ "${1:-}" = "--check" ] && CHECK=1
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
+# Install only the public kit; no sibling repositories, accounts or app dependencies.
+if [ "${1:-}" = "--skills-only" ]; then
+  dest="${TIBEB_SKILLS_DIR:-$HOME/.claude/skills}"
+  mkdir -p "$dest" || exit 1
+  for skill in "$HERE"/kit/skills/*/; do
+    [ -f "$skill/SKILL.md" ] || continue
+    name="$(basename "$skill")"
+    mkdir -p "$dest/$name" || exit 1
+    cp -Rn "$skill/." "$dest/$name/" || exit 1
+    printf 'Public skill ready (existing files preserved): %s\n' "$name"
+  done
+  printf '\nChoose a skill or read kit/guides/11-build-a-business-explainer.md.\n'
+  exit 0
+fi
 BASE="${TIBEB_HOME:-$(dirname "$HERE")}"                      # the sibling repositories live next to this one
 ENGINE="$BASE/resolve-assist"; MOTION="$BASE/motion-studio"; FRAMES="$BASE/hyperframes-studio"
 ENGINE_REPO="${TIBEB_ENGINE_REPO:-https://github.com/Cherireal7/resolve-assist.git}"; ENGINE_BRANCH="${TIBEB_ENGINE_BRANCH:-feat/studio-foundations}"

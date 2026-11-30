@@ -1,0 +1,12 @@
+{
+  "brand": "Your business",
+  "accent": "#7851a9",
+  "ink": "#251039",
+  "paper": "#f7f2fc",
+  "website": "example.com",
+  "visitors": 500,
+  "enquiryRate": 0.04,
+  "closeRate": 0.25,
+  "offer": "Start with a conversation",
+  "credit": "Made with Tibeb"
+}

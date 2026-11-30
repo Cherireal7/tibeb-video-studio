@@ -11,6 +11,21 @@ depending on one.
 
 ![Projects](docs/app/projects.png)
 
+## Make a video with the public kit
+
+You can use the guides, skills, presets and original example directly from this repository. No private asset repository is needed.
+
+```sh
+./scripts/install.sh --skills-only
+cd examples/business-explainer
+npm install
+npm run render
+```
+
+Requires Node 22+, FFmpeg and installed Chrome/Chromium. The starter renders a silent 12-second vertical video with a lit 3D location, illustrative customer maths and a brand ending. Edit its `brief.json` and follow [the full explainer guide](kit/guides/11-build-a-business-explainer.md) to add your own story, voice and sound. The advanced desktop-app setup below is separate from this standalone starter.
+
+See [the public library](kit/ASSET-LIBRARY.md), [bundled skills](kit/guides/10-animation-catalog.md), and [the author’s style-card index](kit/skills/notion-animation-styles/references/index.md). Bring your own or appropriately licensed media; personal Telegram downloads and private reference packs are not published.
+
 ## What you can do today
 
 | Screen | What it does |
@@ -62,7 +77,7 @@ tibeb app
 ```
 
 The script sets up a Mac from scratch: Homebrew tools, the engine and template repositories next to this one
-(both private: each person needs access, or point `TIBEB_ENGINE_REPO` / `TIBEB_MOTION_REPO` at your own copies),
+(the template repository may require access; point `TIBEB_ENGINE_REPO` / `TIBEB_MOTION_REPO` at your own copies when needed),
 Python environments, a `hyperframes-studio` folder, the kit's skills, the asset library, the studio tools for both
 agents and the app itself. It is safe to run again and never overwrites a `style.md`. Each person signs in to
 their own agent (`claude` then `/login`, or `codex login`).
